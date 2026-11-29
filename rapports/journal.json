@@ -291,14 +291,16 @@
    3.16,
    4.26
   ],
-  "statut": "en cours",
-  "resultat_R": 0.71,
-  "tp_touches": 1,
+  "statut": "gagné",
+  "resultat_R": 2.51,
+  "tp_touches": 3,
   "date_entree": "2026-11-27T12:00:00+00:00",
-  "date_sortie": null,
+  "date_sortie": "2026-11-29T19:30:00+00:00",
   "evenements": [
    "▶️ 27/11 13:00 ordre déclenché à 1.09662",
-   "🎯 27/11 16:45 TP1 touché (1.09379) → stop remonté à l'entrée"
+   "🎯 27/11 16:45 TP1 touché (1.09379) → stop remonté à l'entrée",
+   "🎯 29/11 20:30 TP2 touché (1.09035)",
+   "🎯 29/11 20:30 TP3 touché (1.08816)"
   ]
  },
  {
@@ -368,5 +370,69 @@
   "evenements": [
    "🏃 29/11 08:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
   ]
+ },
+ {
+  "id": 12,
+  "date_alerte": "2026-11-29T19:40:01.131973+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 65,
+  "methode": "Entrée sur confirmation",
+  "ordre": "AU MARCHÉ (Sell)",
+  "session": "hors session",
+  "poi": "Order Block Extrême (OB de CHoCH)",
+  "cle": "-1|3612|3689",
+  "marche": "XAUUSD",
+  "prix_alerte": 3654.65,
+  "entree": 3654.65,
+  "stop": 3662.05,
+  "tps": [
+   3635.68,
+   3617.16
+  ],
+  "rr": [
+   2.56,
+   5.06
+  ],
+  "statut": "en cours",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": "2026-11-29T19:30:00+00:00",
+  "date_sortie": null,
+  "evenements": [
+   "▶️ 29/11 20:30 ordre déclenché à 3654.65"
+  ]
+ },
+ {
+  "id": 13,
+  "date_alerte": "2026-11-29T22:10:18.591793+00:00",
+  "sens": -1,
+  "note": "A+",
+  "score": 80,
+  "methode": "Entrée sur confirmation",
+  "ordre": "SELL LIMIT",
+  "session": "hors session",
+  "poi": "Order Block Extrême (OB de CHoCH)",
+  "cle": "-1|3658|3662",
+  "marche": "XAUUSD",
+  "prix_alerte": 3654.79,
+  "entree": 3655.15,
+  "stop": 3662.02,
+  "tps": [
+   3647.76,
+   3639.81,
+   3617.16
+  ],
+  "rr": [
+   1.07,
+   2.23,
+   5.52
+  ],
+  "statut": "en attente",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
+  "date_sortie": null,
+  "evenements": []
  }
 ]
