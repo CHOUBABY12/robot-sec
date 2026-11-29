@@ -334,5 +334,39 @@
    "🎯 27/11 22:30 TP1 touché (1.09315) → stop remonté à l'entrée",
    "↩️ 27/11 23:00 reste fermé à l'entrée (break-even)"
   ]
+ },
+ {
+  "id": 11,
+  "date_alerte": "2026-11-29T07:14:28.039970+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 65,
+  "methode": "Entrée raffinée / sniper",
+  "ordre": "SELL LIMIT",
+  "session": "Killzone Londres",
+  "poi": "Order Block Extrême (OB de CHoCH)",
+  "cle": "-1|3612|3689",
+  "marche": "XAUUSD",
+  "prix_alerte": 3654.58,
+  "entree": 3661.0,
+  "stop": 3664.07,
+  "tps": [
+   3655.37,
+   3654.67,
+   3650.0
+  ],
+  "rr": [
+   1.84,
+   2.06,
+   3.59
+  ],
+  "statut": "annulé",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
+  "date_sortie": null,
+  "evenements": [
+   "🏃 29/11 08:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
+  ]
  }
 ]
