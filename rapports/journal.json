@@ -438,5 +438,37 @@
    "▶️ 30/11 00:00 ordre déclenché à 3655.15",
    "🛑 30/11 00:00 stop touché à 3662.02"
   ]
+ },
+ {
+  "id": 14,
+  "date_alerte": "2026-11-30T16:50:14.876749+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 73,
+  "methode": "Entrée sur confirmation",
+  "ordre": "SELL LIMIT",
+  "session": "Clôture Londres",
+  "poi": "Order Block Décisionnel (OB de BOS)",
+  "cle": "-1|3647|3704",
+  "marche": "XAUUSD",
+  "prix_alerte": 3629.26,
+  "entree": 3656.31,
+  "stop": 3667.71,
+  "tps": [
+   3635.68,
+   3609.2
+  ],
+  "rr": [
+   1.81,
+   4.13
+  ],
+  "statut": "annulé",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
+  "date_sortie": null,
+  "evenements": [
+   "🏃 30/11 17:45 le prix est parti au TP1 sans déclencher l'ordre → annulé"
+  ]
  }
 ]
