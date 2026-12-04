@@ -569,5 +569,67 @@
   "evenements": [
    "🏃 02/12 10:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
   ]
+ },
+ {
+  "id": 18,
+  "date_alerte": "2026-12-04T06:46:46.312372+00:00",
+  "sens": 1,
+  "note": "A",
+  "score": 70,
+  "methode": "Entrée au 50 % du POI",
+  "ordre": "BUY STOP",
+  "session": "hors session",
+  "poi": "Breaker Block (OB cassé → flip)",
+  "cle": "1|3646|3677",
+  "marche": "XAUUSD",
+  "prix_alerte": 3647.34,
+  "entree": 3661.73,
+  "stop": 3642.67,
+  "tps": [
+   3703.98,
+   3733.5
+  ],
+  "rr": [
+   2.22,
+   3.77
+  ],
+  "statut": "en attente",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
+  "date_sortie": null,
+  "evenements": []
+ },
+ {
+  "id": 19,
+  "date_alerte": "2026-12-04T08:01:52.208287+00:00",
+  "sens": 1,
+  "note": "A",
+  "score": 65,
+  "methode": "Entrée raffinée / sniper",
+  "ordre": "BUY LIMIT",
+  "session": "Killzone Londres",
+  "poi": "Order Block Extrême (OB de CHoCH)",
+  "cle": "1|3621|3628",
+  "marche": "XAUUSD",
+  "prix_alerte": 3632.2,
+  "entree": 3628.58,
+  "stop": 3623.83,
+  "tps": [
+   3644.31,
+   3703.98
+  ],
+  "rr": [
+   3.31,
+   15.87
+  ],
+  "statut": "annulé",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
+  "date_sortie": null,
+  "evenements": [
+   "🏃 04/12 09:15 le prix est parti au TP1 sans déclencher l'ordre → annulé"
+  ]
  }
 ]
