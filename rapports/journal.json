@@ -593,12 +593,15 @@
    2.22,
    3.77
   ],
-  "statut": "en attente",
-  "resultat_R": 0.0,
+  "statut": "perdu",
+  "resultat_R": -1.0,
   "tp_touches": 0,
-  "date_entree": null,
-  "date_sortie": null,
-  "evenements": []
+  "date_entree": "2026-12-04T13:30:00+00:00",
+  "date_sortie": "2026-12-04T13:30:00+00:00",
+  "evenements": [
+   "▶️ 04/12 14:30 ordre déclenché à 3661.73",
+   "🛑 04/12 14:30 stop touché à 3642.67"
+  ]
  },
  {
   "id": 19,
