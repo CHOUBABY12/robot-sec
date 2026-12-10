@@ -669,5 +669,39 @@
    "▶️ 07/12 08:45 ordre déclenché à 1.08291",
    "🛑 07/12 09:00 stop touché à 1.08371"
   ]
+ },
+ {
+  "id": 21,
+  "date_alerte": "2026-12-10T09:29:59.319917+00:00",
+  "sens": 1,
+  "note": "A+",
+  "score": 85,
+  "methode": "Entrée sur confirmation",
+  "ordre": "AU MARCHÉ (Buy)",
+  "session": "Killzone Londres",
+  "poi": "Breaker Block (OB cassé → flip)",
+  "cle": "1|3724|3776",
+  "marche": "XAUUSD",
+  "prix_alerte": 3767.35,
+  "entree": 3767.35,
+  "stop": 3718.44,
+  "tps": [
+   3823.65,
+   3880.12,
+   3954.9
+  ],
+  "rr": [
+   1.15,
+   2.31,
+   3.83
+  ],
+  "statut": "en cours",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": "2026-12-10T09:15:00+00:00",
+  "date_sortie": null,
+  "evenements": [
+   "▶️ 10/12 10:15 ordre déclenché à 3767.35"
+  ]
  }
 ]
