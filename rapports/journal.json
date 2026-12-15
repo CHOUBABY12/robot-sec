@@ -734,5 +734,36 @@
   "evenements": [
    "🏃 14/12 08:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
   ]
+ },
+ {
+  "id": 23,
+  "date_alerte": "2026-12-14T22:25:12.540242+00:00",
+  "sens": 1,
+  "note": "A",
+  "score": 65,
+  "methode": "Entrée sur confirmation",
+  "ordre": "AU MARCHÉ (Buy)",
+  "session": "hors session",
+  "poi": "Order Block Extrême (OB de CHoCH)",
+  "cle": "1|3631|3676",
+  "marche": "XAUUSD",
+  "prix_alerte": 3665.81,
+  "entree": 3665.81,
+  "stop": 3675.32,
+  "tps": [
+   3700.0
+  ],
+  "rr": [
+   3.59
+  ],
+  "statut": "gagné",
+  "resultat_R": 1.0,
+  "tp_touches": 0,
+  "date_entree": "2026-12-14T22:15:00+00:00",
+  "date_sortie": "2026-12-14T22:15:00+00:00",
+  "evenements": [
+   "▶️ 14/12 23:15 ordre déclenché à 3665.81",
+   "🛑 14/12 23:15 stop touché à 3675.32"
+  ]
  }
 ]
