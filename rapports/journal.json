@@ -791,13 +791,45 @@
    3.05,
    4.06
   ],
-  "statut": "en cours",
-  "resultat_R": 0.0,
+  "statut": "perdu",
+  "resultat_R": -1.0,
   "tp_touches": 0,
   "date_entree": "2026-12-15T20:45:00+00:00",
-  "date_sortie": null,
+  "date_sortie": "2026-12-16T02:00:00+00:00",
   "evenements": [
-   "▶️ 15/12 21:45 ordre déclenché à 3707.41"
+   "▶️ 15/12 21:45 ordre déclenché à 3707.41",
+   "🛑 16/12 03:00 stop touché à 3671.65"
+  ]
+ },
+ {
+  "id": 25,
+  "date_alerte": "2026-12-16T08:00:24.984000+00:00",
+  "sens": 1,
+  "note": "A+",
+  "score": 85,
+  "methode": "Entrée sur confirmation",
+  "ordre": "AU MARCHÉ (Buy)",
+  "session": "Killzone Londres",
+  "poi": "Order Block Extrême (OB de CHoCH)",
+  "cle": "1|3631|3676",
+  "marche": "XAUUSD",
+  "prix_alerte": 3677.65,
+  "entree": 3677.65,
+  "stop": 3671.9,
+  "tps": [
+   3700.0
+  ],
+  "rr": [
+   3.89
+  ],
+  "statut": "perdu",
+  "resultat_R": -1.0,
+  "tp_touches": 0,
+  "date_entree": "2026-12-16T08:00:00+00:00",
+  "date_sortie": "2026-12-16T08:00:00+00:00",
+  "evenements": [
+   "▶️ 16/12 09:00 ordre déclenché à 3677.65",
+   "🛑 16/12 09:00 stop touché à 3671.90"
   ]
  }
 ]
