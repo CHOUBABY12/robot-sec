@@ -831,5 +831,37 @@
    "▶️ 16/12 09:00 ordre déclenché à 3677.65",
    "🛑 16/12 09:00 stop touché à 3671.90"
   ]
+ },
+ {
+  "id": 26,
+  "date_alerte": "2026-12-17T07:10:50.961895+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 65,
+  "methode": "Entrée raffinée / sniper",
+  "ordre": "SELL LIMIT",
+  "session": "Killzone Londres",
+  "poi": "Order Block Décisionnel (OB de BOS)",
+  "cle": "-1|3700|3726",
+  "marche": "XAUUSD",
+  "prix_alerte": 3679.36,
+  "entree": 3712.82,
+  "stop": 3716.52,
+  "tps": [
+   3700.0,
+   3683.92
+  ],
+  "rr": [
+   3.46,
+   7.8
+  ],
+  "statut": "annulé",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
+  "date_sortie": null,
+  "evenements": [
+   "🏃 17/12 08:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
+  ]
  }
 ]
