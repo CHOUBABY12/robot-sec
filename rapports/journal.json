@@ -930,5 +930,35 @@
   "evenements": [
    "🏃 18/12 10:15 le prix est parti au TP1 sans déclencher l'ordre → annulé"
   ]
+ },
+ {
+  "id": 29,
+  "date_alerte": "2026-12-19T12:01:52.064341+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 65,
+  "methode": "Entrée au 50 % du POI",
+  "ordre": "SELL LIMIT",
+  "session": "Killzone New York",
+  "poi": "Zone Offre RBD",
+  "cle": "-1|3699|3712",
+  "marche": "XAUUSD",
+  "prix_alerte": 3653.96,
+  "entree": 3705.46,
+  "stop": 3712.55,
+  "tps": [
+   3666.63
+  ],
+  "rr": [
+   5.48
+  ],
+  "statut": "annulé",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
+  "date_sortie": null,
+  "evenements": [
+   "🏃 19/12 13:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
+  ]
  }
 ]
