@@ -960,5 +960,37 @@
   "evenements": [
    "🏃 19/12 13:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
   ]
+ },
+ {
+  "id": 30,
+  "date_alerte": "2026-12-20T22:06:55.026423+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 65,
+  "methode": "Entrée sur confirmation",
+  "ordre": "AU MARCHÉ (Sell)",
+  "session": "hors session",
+  "poi": "Order Block Extrême (OB de CHoCH)",
+  "cle": "EURUSD|-1|1.067|1.07",
+  "marche": "EURUSD",
+  "prix_alerte": 1.06723,
+  "entree": 1.06723,
+  "stop": 1.07001,
+  "tps": [
+   1.06303,
+   1.06146
+  ],
+  "rr": [
+   1.51,
+   2.07
+  ],
+  "statut": "en cours",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": "2026-12-20T22:00:00+00:00",
+  "date_sortie": null,
+  "evenements": [
+   "▶️ 20/12 23:00 ordre déclenché à 1.06723"
+  ]
  }
 ]
