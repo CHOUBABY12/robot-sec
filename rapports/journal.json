@@ -1093,5 +1093,37 @@
   "evenements": [
    "🏃 24/12 08:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
   ]
+ },
+ {
+  "id": 34,
+  "date_alerte": "2026-12-24T19:11:54.131900+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 68,
+  "methode": "Entrée sur confirmation",
+  "ordre": "SELL LIMIT",
+  "session": "hors session",
+  "poi": "Order Block Décisionnel (OB de BOS)",
+  "cle": "-1|3654|3688",
+  "marche": "XAUUSD",
+  "prix_alerte": 3637.15,
+  "entree": 3641.03,
+  "stop": 3650.17,
+  "tps": [
+   3625.76,
+   3618.81,
+   3606.62
+  ],
+  "rr": [
+   1.67,
+   2.43,
+   3.77
+  ],
+  "statut": "en attente",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
+  "date_sortie": null,
+  "evenements": []
  }
 ]
