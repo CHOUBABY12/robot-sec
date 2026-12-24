@@ -1052,13 +1052,46 @@
    1.93,
    2.56
   ],
-  "statut": "en cours",
-  "resultat_R": 0.0,
+  "statut": "perdu",
+  "resultat_R": -1.0,
   "tp_touches": 0,
   "date_entree": "2026-12-23T15:45:00+00:00",
+  "date_sortie": "2026-12-23T22:45:00+00:00",
+  "evenements": [
+   "▶️ 23/12 16:45 ordre déclenché à 1.06701",
+   "🛑 23/12 23:45 stop touché à 1.06975"
+  ]
+ },
+ {
+  "id": 33,
+  "date_alerte": "2026-12-24T07:06:32.876175+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 65,
+  "methode": "Entrée raffinée / sniper",
+  "ordre": "SELL LIMIT",
+  "session": "Killzone Londres",
+  "poi": "Order Block Décisionnel (OB de BOS)",
+  "cle": "-1|3654|3688",
+  "marche": "XAUUSD",
+  "prix_alerte": 3654.38,
+  "entree": 3673.92,
+  "stop": 3682.13,
+  "tps": [
+   3650.02,
+   3625.76
+  ],
+  "rr": [
+   2.91,
+   5.87
+  ],
+  "statut": "annulé",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
   "date_sortie": null,
   "evenements": [
-   "▶️ 23/12 16:45 ordre déclenché à 1.06701"
+   "🏃 24/12 08:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
   ]
  }
 ]
