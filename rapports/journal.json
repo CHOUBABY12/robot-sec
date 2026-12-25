@@ -1119,11 +1119,13 @@
    2.43,
    3.77
   ],
-  "statut": "en attente",
+  "statut": "annulé",
   "resultat_R": 0.0,
   "tp_touches": 0,
   "date_entree": null,
   "date_sortie": null,
-  "evenements": []
+  "evenements": [
+   "⌛ ordre non déclenché avant 25/12 04:11 → annulé"
+  ]
  }
 ]
