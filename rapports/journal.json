@@ -1191,5 +1191,35 @@
   "evenements": [
    "🏃 26/12 09:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
   ]
+ },
+ {
+  "id": 37,
+  "date_alerte": "2026-12-27T06:04:03.129682+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 65,
+  "methode": "Entrée au 50 % du POI",
+  "ordre": "SELL LIMIT",
+  "session": "hors session",
+  "poi": "Inverse FVG",
+  "cle": "-1|3640|3644",
+  "marche": "XAUUSD",
+  "prix_alerte": 3639.7,
+  "entree": 3642.15,
+  "stop": 3644.79,
+  "tps": [
+   3635.04,
+   3627.79
+  ],
+  "rr": [
+   2.69,
+   5.44
+  ],
+  "statut": "en attente",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
+  "date_sortie": null,
+  "evenements": []
  }
 ]
