@@ -1215,11 +1215,43 @@
    2.69,
    5.44
   ],
-  "statut": "en attente",
+  "statut": "annulé",
   "resultat_R": 0.0,
   "tp_touches": 0,
   "date_entree": null,
   "date_sortie": null,
-  "evenements": []
+  "evenements": [
+   "⌛ ordre non déclenché avant 27/12 15:04 → annulé"
+  ]
+ },
+ {
+  "id": 38,
+  "date_alerte": "2026-12-27T15:03:25.014780+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 65,
+  "methode": "Entrée au 50 % du POI",
+  "ordre": "SELL LIMIT",
+  "session": "Clôture Londres",
+  "poi": "Zone Offre RBD",
+  "cle": "-1|3640|3640",
+  "marche": "XAUUSD",
+  "prix_alerte": 3634.69,
+  "entree": 3639.8,
+  "stop": 3640.34,
+  "tps": [
+   3635.04
+  ],
+  "rr": [
+   8.74
+  ],
+  "statut": "annulé",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
+  "date_sortie": null,
+  "evenements": [
+   "🏃 27/12 16:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
+  ]
  }
 ]
