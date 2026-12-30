@@ -1286,5 +1286,67 @@
    "▶️ 29/12 08:30 ordre déclenché à 1.06659",
    "🛑 29/12 10:00 stop touché à 1.06804"
   ]
+ },
+ {
+  "id": 40,
+  "date_alerte": "2026-12-30T12:06:42.754534+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 65,
+  "methode": "Entrée raffinée / sniper",
+  "ordre": "SELL LIMIT",
+  "session": "Killzone New York",
+  "poi": "Order Block Décisionnel (OB de BOS)",
+  "cle": "-1|3611|3623",
+  "marche": "XAUUSD",
+  "prix_alerte": 3532.63,
+  "entree": 3611.41,
+  "stop": 3614.04,
+  "tps": [
+   3594.32
+  ],
+  "rr": [
+   6.52
+  ],
+  "statut": "annulé",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": null,
+  "date_sortie": null,
+  "evenements": [
+   "🏃 30/12 13:00 le prix est parti au TP1 sans déclencher l'ordre → annulé"
+  ]
+ },
+ {
+  "id": 41,
+  "date_alerte": "2026-12-30T12:36:44.861494+00:00",
+  "sens": -1,
+  "note": "A",
+  "score": 70,
+  "methode": "Entrée sur confirmation",
+  "ordre": "SELL LIMIT",
+  "session": "Killzone New York",
+  "poi": "Order Block Décisionnel (OB de BOS)",
+  "cle": "-1|3547|3572",
+  "marche": "XAUUSD",
+  "prix_alerte": 3528.74,
+  "entree": 3541.22,
+  "stop": 3572.99,
+  "tps": [
+   3508.04,
+   3426.48
+  ],
+  "rr": [
+   1.04,
+   3.61
+  ],
+  "statut": "en cours",
+  "resultat_R": 0.0,
+  "tp_touches": 0,
+  "date_entree": "2026-12-30T14:00:00+00:00",
+  "date_sortie": null,
+  "evenements": [
+   "▶️ 30/12 15:00 ordre déclenché à 3541.22"
+  ]
  }
 ]
