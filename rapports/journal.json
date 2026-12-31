@@ -1340,13 +1340,14 @@
    1.04,
    3.61
   ],
-  "statut": "en cours",
-  "resultat_R": 0.0,
+  "statut": "perdu",
+  "resultat_R": -1.0,
   "tp_touches": 0,
   "date_entree": "2026-12-30T14:00:00+00:00",
-  "date_sortie": null,
+  "date_sortie": "2026-12-31T03:30:00+00:00",
   "evenements": [
-   "▶️ 30/12 15:00 ordre déclenché à 3541.22"
+   "▶️ 30/12 15:00 ordre déclenché à 3541.22",
+   "🛑 31/12 04:30 stop touché à 3572.99"
   ]
  }
 ]
